@@ -93,7 +93,7 @@ begin
     end;
 
     {$IFDEF CI}
-    nunitLogger := TDUnitXXMLNUnitFileLogger.Create(TDUnitX.Options.XMLOutputFile);
+    nunitLogger := TDUnitXXMLNUnitFileLogger.Create(TDUnitX.Options.XMLOutputFile, TDUnitX.Options.NUnitXmlVersion);
     runner.AddLogger(nunitLogger);
     {$ENDIF}
 

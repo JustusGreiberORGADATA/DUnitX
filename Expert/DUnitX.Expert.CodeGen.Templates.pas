@@ -88,8 +88,8 @@ resourcestring
     '      logger := TDUnitXConsoleLogger.Create(TDUnitX.Options.ConsoleMode = TDunitXConsoleMode.Quiet);'#13#10 +
     '      runner.AddLogger(logger);'#13#10 +
     '    end;'#13#10 +
-    '    //Generate an NUnit compatible XML File'#13#10 +
-    '    nunitLogger := TDUnitXXMLNUnitFileLogger.Create(TDUnitX.Options.XMLOutputFile);'#13#10 +
+    '    //Generate an NUnit compatible XML File (defaults to NUnit2, use --nunitxmlversion:NUnit3 to switch)'#13#10 +
+    '    nunitLogger := TDUnitXXMLNUnitFileLogger.Create(TDUnitX.Options.XMLOutputFile, TDUnitX.Options.NUnitXmlVersion);'#13#10 +
     '    runner.AddLogger(nunitLogger);'#13#10 +
     #13#10 +
     '    //Run tests'#13#10 +

@@ -61,6 +61,12 @@ begin
       TDUnitX.Options.XMLOutputFile := value;
     end);
 
+  TOptionsRegistry.RegisterOption<TNUnitXmlVersion>('nunitxmlversion', 'nxv', 'NUnit XML schema version to write - NUnit2 (default) or NUnit3',
+    procedure(value : TNUnitXmlVersion)
+    begin
+      TDUnitX.Options.NUnitXmlVersion := value;
+    end);
+
   TOptionsRegistry.RegisterOption<string>('runlist', 'rl', 'Specify the name of a file which lists the tests to run.',
     procedure(value : string)
     begin
