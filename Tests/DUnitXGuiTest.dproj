@@ -78,6 +78,7 @@
 			<DCCReference Include="DUnitX.Tests.Framework.pas"/>
 			<DCCReference Include="DUnitX.Tests.IoC.pas"/>
 			<DCCReference Include="DUnitX.Tests.Loggers.XML.NUnit.pas"/>
+			<DCCReference Include="DUnitX.Tests.Loggers.XML.NUnit3.pas"/>
 			<DCCReference Include="DUnitX.Tests.TestFixture.pas"/>
 			<DCCReference Include="DUnitX.Tests.Utils.XML.pas"/>
 			<DCCReference Include="DUnitX.Tests.WeakReference.pas"/>

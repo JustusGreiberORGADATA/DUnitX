@@ -13,6 +13,7 @@ uses
   {$ELSE}
   DUnitX.Loggers.Console,
   DUnitX.Loggers.Xml.NUnit,
+  DUnitX.Loggers.Xml.NUnit3,
   {$ENDIF}
   DunitX.Init,
   DUnitX.Tests.Assert in 'DUnitX.Tests.Assert.pas',
@@ -24,6 +25,7 @@ uses
   DUnitX.Tests.Utils.XML in 'DUnitX.Tests.Utils.XML.pas',
   DUnitX.Tests.WeakReference in 'DUnitX.Tests.WeakReference.pas',
   DUnitX.Tests.Loggers.XML.NUnit in 'DUnitX.Tests.Loggers.XML.NUnit.pas',
+  DUnitX.Tests.Loggers.XML.NUnit3 in 'DUnitX.Tests.Loggers.XML.NUnit3.pas',
   DUnitX.SingleNameSpace in 'DUnitX.SingleNameSpace.pas',
   DUnitX.Tests.MemoryLeaks in 'DUnitX.Tests.MemoryLeaks.pas',
   DUnitX.Tests.CommandLineParser in 'DUnitX.Tests.CommandLineParser.pas',

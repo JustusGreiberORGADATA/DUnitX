@@ -13,6 +13,7 @@ uses
   DUnitX.Loggers.Console in '..\Source\DUnitX.Loggers.Console.pas',
   DUnitX.Loggers.Text in '..\Source\DUnitX.Loggers.Text.pas',
   DUnitX.Loggers.XML.NUnit in '..\Source\DUnitX.Loggers.XML.NUnit.pas',
+  DUnitX.Loggers.XML.NUnit3 in '..\Source\DUnitX.Loggers.XML.NUnit3.pas',
   DUnitX.Loggers.XML.xUnit in '..\Source\DUnitX.Loggers.XML.xUnit.pas',
   DUnitX.MacOS.Console in '..\Source\DUnitX.MacOS.Console.pas',
   DUnitX.Test in '..\Source\DUnitX.Test.pas',

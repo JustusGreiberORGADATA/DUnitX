@@ -103,6 +103,7 @@
 			<DCCReference Include="DUnitX.Tests.Utils.XML.pas"/>
 			<DCCReference Include="DUnitX.Tests.WeakReference.pas"/>
 			<DCCReference Include="DUnitX.Tests.Loggers.XML.NUnit.pas"/>
+			<DCCReference Include="DUnitX.Tests.Loggers.XML.NUnit3.pas"/>
 			<DCCReference Include="DUnitX.SingleNameSpace.pas"/>
 			<DCCReference Include="DUnitX.Tests.MemoryLeaks.pas"/>
 			<DCCReference Include="DUnitX.Tests.CommandLineParser.pas"/>

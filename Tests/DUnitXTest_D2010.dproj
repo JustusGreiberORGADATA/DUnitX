@@ -96,13 +96,14 @@
 			<DCCReference Include="DUnitX.Tests.Utils.XML.pas"/>
 			<DCCReference Include="DUnitX.Tests.WeakReference.pas"/>
 			<DCCReference Include="DUnitX.Tests.Loggers.XML.NUnit.pas"/>
+			<DCCReference Include="DUnitX.Tests.Loggers.XML.NUnit3.pas"/>
 			<DCCReference Include="..\Source\DUnitX.Loggers.XML.NUnit.pas"/>
 			<DCCReference Include="DUnitX.SingleNameSpace.pas"/>
 			<DCCReference Include="..\Source\DUnitX.MemoryLeakMonitor.Default.pas"/>
 			<DCCReference Include="..\Source\DUnitX.MemoryLeakMonitor.FastMM4.pas"/>
 			<DCCReference Include="DUnitX.Tests.MemoryLeaks.pas"/>
 			<DCCReference Include="..\Source\DUnitX.Extensibility.pas"/>
-			
+
 			<DCCReference Include="..\Source\DUnitX.FixtureProvider.pas"/>
 			<DCCReference Include="DUnitX.Tests.CommandLineParser.pas"/>
 			<DCCReference Include="..\Source\DUnitX.Filters.pas"/>

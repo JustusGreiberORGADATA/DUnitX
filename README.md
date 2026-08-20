@@ -14,11 +14,11 @@ DUnitX Features
  * API Documented using Xml-Doc
  * Console Based Runner
  * XML Logging
-   * produces output compatible with NUnit (compatible with CI servers like [ContinuaCI](https://www.finalbuilder.com/continua-ci))
+    * produces output compatible with NUnit 2 (compatible with CI servers like [ContinuaCI](https://www.finalbuilder.com/continua-ci)) and NUnit 3.
    * produces output compatible with JUnit (compatible with [Gitlab CI](https://docs.gitlab.com/ee/ci/unit_test_reports.html))
  * Cross platform currently supporting:
     * Win32,Win64 and OSX Compilers.
- * Limited backwards compatibility with DUnit test classes. 
+ * Limited backwards compatibility with DUnit test classes.
  * [Wizard](https://www.finalbuilder.com/Resources/Blogs/dunitx-has-a-wizard) for creating new tests.
 
 DUnitX Planned Features
@@ -29,7 +29,7 @@ This is far from a complete list, but a few planned features are listed here to 
  * ~~GUI Test Runner~~ - Use [TestInsight](https://bitbucket.org/sglienke/testinsight/wiki/Home)
  * Multi-threaded tests - the ability to have test fixtures run in their own
   threads.
- * Remote logging - Simple way to run tests on remote machines (just an idea at this point) 
+ * Remote logging - Simple way to run tests on remote machines (just an idea at this point)
  * Data driven test cases - the ability to provide a test method with a data source and test each entry in the data source. The data source will be virtualised so it can be anything (text file, db table etc).
 
 Tips and Tricks
@@ -47,15 +47,15 @@ Support
 A [Delphi Praxis Forum](https://en.delphipraxis.net/forum/36-dunitx/) has been setup to discuss DUnitX.
 
 Contributors
-============    
+============
 
-A [recent list of contributors](https://github.com/VSoftTechnologies/DUnitX/graphs/contributors) can always be obtained on GitHub.                              
+A [recent list of contributors](https://github.com/VSoftTechnologies/DUnitX/graphs/contributors) can always be obtained on GitHub.
 
 License
 ========
-Apache Version 2.0 
+Apache Version 2.0
 Copyright (C) 2012+ Vincent Parrett
-vincent@finalbuilder.com                                         
+vincent@finalbuilder.com
 http://www.finalbuilder.com
 
 See license.txt for details.

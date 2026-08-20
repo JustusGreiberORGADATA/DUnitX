@@ -56,6 +56,7 @@ resourcestring
     '{$IFNDEF TESTINSIGHT}'#13#10 +
     '  DUnitX.Loggers.Console,'#13#10 +
     '  DUnitX.Loggers.Xml.NUnit,'#13#10 +
+    '  DUnitX.Loggers.Xml.NUnit3,'#13#10 +
     '{$ENDIF}'#13#10 +
     '  DUnitX.TestFramework;'#13#10 +
     #13#10 +
